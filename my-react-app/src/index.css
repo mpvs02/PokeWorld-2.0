@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-amber-50 text-gray-800 font-sans;
+}
+
+img {
+  image-rendering: pixelated;
+}
